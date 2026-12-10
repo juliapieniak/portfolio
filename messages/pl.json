@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "title": "Julia Pieniak - Tech & Data Specialist",
+    "description": "Absolwentka informatyki ze specjalizacją AI i Machine Learning, z ponad 3,5‑letnim doświadczeniem w międzynarodowym środowisku IT."
+  },
+  "language": {
+    "label": "Zmień język"
+  },
+  "nav": {
+    "about": "O mnie",
+    "projects": "Projekty",
+    "experience": "Doświadczenie",
+    "skills": "Umiejętności",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "role": "Tech & Data Specialist",
+    "title": "Cześć, jestem Julia. Zamieniam dane i kod w rzeczy, które działają.",
+    "headline": "Absolwentka informatyki ze specjalizacją AI i Machine Learning, z ponad 3,5‑letnim doświadczeniem w międzynarodowym środowisku IT.",
+    "seeProjects": "Zobacz moje projekty",
+    "downloadCv": "Pobierz CV"
+  },
+  "about": {
+    "eyebrow": "O mnie",
+    "title": "Pomiędzy technologią a biznesem",
+    "paragraphs": [
+      "Ukończyłam informatykę (inżynier, 2026) ze specjalizacją AI i Data Science. Moje projekty to m.in. aplikacja full-stack w Next.js z funkcjami opartymi na LLM, rozpoznawanie emocji siecią CNN, przewidywanie cen z użyciem uczenia maszynowego i testy wydajności chmurowej bazy danych.",
+      "Zawodowo od ponad 3,5 roku zajmuję się IT sourcingiem w Heineken i RITS - współpracuję z liderami zespołów inżynierskich, analizuję dane rekrutacyjne, przedstawiam wnioski interesariuszom i pomagam budować zespoły architektów, inżynierów i specjalistów od danych w Europie i USA.",
+      "Teraz w pełni przechodzę do roli technicznej, w której połączę praktyczne umiejętności techniczne z doświadczeniem w komunikacji i współpracy z interesariuszami, które już mam."
+    ],
+    "basedIn": "Lokalizacja",
+    "location": "Warszawa, Polska",
+    "education": "Wykształcenie",
+    "languages": "Języki"
+  },
+  "projects": {
+    "eyebrow": "Projekty",
+    "title": "Wybrane projekty",
+    "filterLabel": "Filtruj projekty",
+    "categories": {
+      "All": "Wszystkie",
+      "Web": "Web",
+      "AI / ML": "AI / ML",
+      "Data": "Dane"
+    },
+    "liveDemo": "Demo na żywo ↗",
+    "code": "Kod na GitHubie ↗",
+    "codeSoon": "Kod wkrótce",
+    "moreScreenshots": "Więcej zrzutów ekranu ({count})",
+    "more": "Więcej:",
+    "previewFeatures": "Dashboard · Planer posiłków · Przepisy · Cele",
+    "openDemo": "Otwórz demo →",
+    "items": {
+      "nutritrack": {
+        "title": "NutriTrack",
+        "tagline": "Aplikacja full-stack do planowania posiłków z asystentem AI",
+        "description": "Aplikacja webowa do planowania posiłków, liczenia kalorii i makroskładników, zarządzania przepisami i śledzenia postępów - teraz z dwiema funkcjami opartymi na LLM. Dane każdego użytkownika są odizolowane dzięki uwierzytelnianiu Supabase i Row Level Security w PostgreSQL.",
+        "highlights": [
+          "Szacowanie AI: opisujesz posiłek zwykłym tekstem i dostajesz kalorie, makroskładniki i kroki przygotowania, które możesz sprawdzić i poprawić przed zapisaniem",
+          "Asystent AI: odpowiada na pytania o Twoje posiłki i cele, korzystając z narzędzi tylko do odczytu (tool calling)",
+          "130 testów automatycznych - jednostkowe, integracyjne i E2E w Playwright",
+          "Dashboard, planer posiłków, przepisy i cele; architektura opisana w UML"
+        ],
+        "images": [
+          "Dashboard z dziennym podsumowaniem kalorii i makroskładników",
+          "Szacowanie AI uzupełniające przepis na podstawie opisu tekstowego",
+          "Asystent AI, który zna Twoje cele, posiłki i przepisy"
+        ]
+      },
+      "emotion-cnn": {
+        "title": "Rozpoznawanie emocji (CNN)",
+        "tagline": "Deep learning do rozpoznawania emocji na twarzy",
+        "description": "Konwolucyjna sieć neuronowa zbudowana od podstaw w PyTorch, rozpoznająca 7 emocji na zbiorze FER2013 (35,9 tys. zdjęć twarzy), rozbudowana o pipeline end-to-end: zdjęcie → wykrycie twarzy (MTCNN) → rozpoznanie emocji.",
+        "highlights": [
+          "Systematyczne eksperymenty: optymalizatory, learning rate, dropout, głębokość sieci, BatchNorm",
+          "62,4% trafności na zbiorze testowym, którego model wcześniej nie widział - blisko ~65% osiąganych przez ludzi na FER2013",
+          "Najlepiej rozpoznaje radość (87%) i zaskoczenie (76%)"
+        ],
+        "images": [
+          "Losowe twarze ze zbioru testowego: prawdziwa emocja vs odpowiedź modelu (zielony = trafienie, czerwony = pomyłka)",
+          "Pipeline end-to-end: twarz wykryta na zdjęciu i rozpoznana jako happy (pewność 1.00). Zdjęcie: Unsplash",
+          "Pipeline end-to-end na zdjęciu z kolorowym oświetleniem: neutral (pewność 0.83). Zdjęcie: Unsplash",
+          "Trafność i strata na zbiorze walidacyjnym dla dwóch architektur CNN",
+          "Znormalizowana macierz pomyłek najlepszego modelu"
+        ]
+      },
+      "house-price-prediction": {
+        "title": "Przewidywanie cen domów",
+        "tagline": "Porównanie modeli regresji ML",
+        "description": "Modułowy pipeline ML w Pythonie przewidujący ceny nieruchomości mieszkalnych na zbiorze Kaggle House Prices. Wytrenowałam i porównałam trzy modele, a jako model końcowy wybrałam XGBoost.",
+        "highlights": [
+          "XGBoost: R² 0,914, RMSE ≈ 25,7 tys. $",
+          "~40× szybszy trening niż Random Forest (0,19 s vs 7,47 s)",
+          "Pipeline: czyszczenie danych → cechy → trening → ewaluacja → serializacja → predykcja"
+        ],
+        "images": [
+          "Ważność cech w modelu XGBoost",
+          "Ceny przewidywane vs rzeczywiste"
+        ]
+      },
+      "mongodb-performance": {
+        "title": "Analiza wydajności MongoDB Atlas",
+        "tagline": "Testy obciążeniowe chmurowej bazy danych i statystyka",
+        "description": "Chmurowe środowisko MongoDB Atlas z ponad 83 tys. dokumentów (zbiór Netflix), udostępnione przez REST API we Flasku i przetestowane obciążeniowo w Apache JMeter. Czasy odpowiedzi porównałam formalnymi testami statystycznymi.",
+        "highlights": [
+          "4 endpointy × 50 żądań w każdej sekwencji testowej",
+          "Testy Shapiro-Wilka, Levene'a, t-Studenta i Welcha (p < 0,01)",
+          "Cały proces: przygotowanie danych → klaster → API → testy obciążeniowe → analiza"
+        ],
+        "images": [
+          "Architektura środowiska do testów wydajności",
+          "Przefiltrowane czasy odpowiedzi"
+        ]
+      },
+      "powerbi-superstore": {
+        "title": "Analiza wyników biznesowych w Power BI",
+        "tagline": "Dashboard sprzedaży i rentowności",
+        "description": "Interaktywne rozwiązanie w Power BI, które odpowiada na pytania biznesowe o źródła zysku: które produkty i regiony radzą sobie najlepiej i jak rabaty wpływają na marże.",
+        "highlights": [
+          "Model danych w schemacie gwiazdy, ETL w Power Query i miary DAX",
+          "Wskazanie grup produktów przynoszących straty i negatywnego wpływu wysokich rabatów",
+          "Drzewo dekompozycji i analizy AI do szczegółowej analizy danych"
+        ],
+        "images": [
+          "Strona dashboardu z oceną sklepów",
+          "Druga strona dashboardu"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "eyebrow": "Doświadczenie",
+    "title": "Gdzie pracowałam",
+    "jobs": [
+      {
+        "company": "Heineken",
+        "role": "IT Sourcing Specialist",
+        "period": "04.2025 - obecnie",
+        "location": "Warszawa",
+        "points": [
+          "Zamknęłam 31 rekrutacji, w tym na trudne do obsadzenia role seniorskie: Software Development Lead, Senior Architect, Architecture Manager, Data Engineering Manager.",
+          "Współpracuję z managerami w Amsterdamie i zespołami w Polsce przy zbieraniu wymagań i planowaniu rekrutacji.",
+          "Analizuję wskaźniki odpowiedzi i trendy w ofertach oraz przedstawiam interesariuszom rekomendacje oparte na danych."
+        ]
+      },
+      {
+        "company": "RITS",
+        "role": "IT Sourcing Specialist → Mid",
+        "period": "06.2023 - 04.2025",
+        "location": "Warszawa",
+        "points": [
+          "Dostarczałam kandydatów klientom z sektora publicznego i prywatnego w Polsce, Brukseli i USA, utrzymując KPI i SLA na poziomie 90–100%.",
+          "Po roku awansowałam na stanowisko Mid; prowadziłam cotygodniowe spotkania, na których dzieliliśmy się wiedzą.",
+          "Poprawiłam jakość bazy kandydatów, wprowadzając nowe zasady zarządzania danymi."
+        ]
+      },
+      {
+        "company": "Solvd, Inc.",
+        "role": "Java Test Automation Trainee",
+        "period": "04.2023 - 07.2023",
+        "location": "Warszawa",
+        "points": [
+          "Praktyki studenckie: programowanie w Javie, testowanie, bazy danych SQL, Docker i praca w Agile."
+        ]
+      },
+      {
+        "company": "Miinto",
+        "role": "Research / Product Flow Specialist",
+        "period": "11.2021 - 06.2023",
+        "location": "Warszawa",
+        "points": [
+          "Analizowałam dane biznesowe w Excelu, Google Sheets i Power BI, wspierając bieżące operacje i decyzje."
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Umiejętności",
+    "title": "Z czym pracuję",
+    "groups": {
+      "programming": "Programowanie",
+      "aiData": "AI i dane",
+      "databases": "Bazy danych",
+      "tools": "Narzędzia i praktyki"
+    }
+  },
+  "education": {
+    "title": "Wykształcenie",
+    "coursesTitle": "Kursy",
+    "degree": "Inżynier informatyki",
+    "detail": "Specjalizacja: AI i Data Science · Ukończone 07.2026",
+    "schools": "Polsko-Japońska Akademia Technik Komputerowych → Uniwersytet Vizja, Warszawa",
+    "courses": [
+      "AI in Business Development - Google (2025)",
+      "IT Systems Security - CyberSkiller (2024)",
+      "Python Project Lab - PJATK (2023)"
+    ],
+    "languages": "polski (ojczysty), angielski (C1)"
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Szukam pracy jako Junior Tech, Data lub Business Analyst. Porozmawiajmy.",
+    "builtWith": "Zbudowane w Next.js i Tailwind CSS"
+  }
+}
