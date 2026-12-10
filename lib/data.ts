@@ -14,7 +14,7 @@ export const profile = {
   intro:
     "I build web applications, machine learning models and data dashboards — and I know how technology teams and business stakeholders work together, because for the last few years I have been working right between them.",
   about: [
-    "I graduated in Computer Science (B.Eng., 2026) with a specialisation in AI & Data Science. My projects range from a full-stack Next.js app with automated tests to CNN-based emotion recognition, ML price prediction and cloud database performance testing.",
+    "I graduated in Computer Science (B.Eng., 2026) with a specialisation in AI & Data Science. My projects range from a full-stack Next.js app with LLM-powered features to CNN-based emotion recognition, ML price prediction and cloud database performance testing.",
     "Professionally, I have spent 3.5+ years in IT sourcing at Heineken and RITS — working with engineering leaders, analysing hiring data, presenting insights to stakeholders and helping build teams of architects, engineers and data specialists across Europe and the US.",
     "I am now moving fully into a technical role, where I can combine hands-on technical skills with the communication and stakeholder experience I already have.",
   ],
@@ -40,21 +40,25 @@ export const projects: Project[] = [
   {
     slug: "nutritrack",
     title: "NutriTrack",
-    tagline: "Full-stack nutrition tracking app",
+    tagline: "Full-stack meal planner with an AI assistant",
     category: "Web",
     featured: true,
     description:
-      "A web app to plan meals, track calories and macros, manage recipes and monitor progress. Each user's data is isolated with Supabase auth and PostgreSQL Row Level Security.",
+      "A web app to plan meals, track calories and macros, manage recipes and monitor progress — now with two LLM features. Each user's data is isolated with Supabase auth and PostgreSQL Row Level Security.",
     highlights: [
-      "Dashboard, calendar meal planner, recipes and goal settings",
-      "59 automated tests — unit, integration and Playwright E2E",
-      "Architecture documented in 5 UML diagrams",
-      "Deployed on Vercel",
+      "AI estimate: describe a meal in plain text and get editable calories, macros and steps to review before saving",
+      "AI assistant: answers questions about your own meals and goals via read-only tool calling",
+      "130 automated tests — unit, integration and Playwright E2E",
+      "Dashboard, meal planner, recipes and goals; architecture documented in UML",
     ],
-    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vitest", "Playwright"],
-    github: "https://github.com/juliapieniak/nutritrack-ui",
+    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Vercel AI SDK", "Gemini", "Zod", "Tailwind CSS", "Vitest", "Playwright"],
+    github: "https://github.com/juliapieniak/nutritrack",
     demo: "https://nutritrack-ui.vercel.app/",
-    images: [],
+    images: [
+      { src: "/projects/nutritrack-dashboard.png", alt: "Daily overview dashboard with calories and macro progress", width: 2262, height: 1338 },
+      { src: "/projects/nutritrack-ai-estimate.png", alt: "AI estimate filling a recipe from a plain-text description", width: 992, height: 1198 },
+      { src: "/projects/nutritrack-assistant.png", alt: "AI assistant that reads your goals, meals and recipes", width: 2262, height: 1338 },
+    ],
   },
   {
     slug: "emotion-cnn",
@@ -66,11 +70,15 @@ export const projects: Project[] = [
       "A convolutional neural network built from scratch in PyTorch to recognise 7 emotions on the FER2013 dataset (35.9k face images), extended into an end-to-end pipeline: photo → face detection (MTCNN) → emotion prediction.",
     highlights: [
       "Systematic experiments: optimizers, learning rates, dropout, depth, BatchNorm",
-      "62.4% validation accuracy — close to the ~65% human benchmark on FER2013",
+      "62.4% accuracy on the unseen test set — close to the ~65% human benchmark on FER2013",
       "Best on 'happy' (87%) and 'surprise' (76%)",
     ],
     stack: ["Python", "PyTorch", "CNN", "Computer Vision", "MTCNN"],
+    github: "https://github.com/juliapieniak/emotion-cnn",
     images: [
+      { src: "/projects/emotion-cnn-predictions.png", alt: "Random test faces with true emotion vs model prediction (green = correct, red = wrong)", width: 1445, height: 1181 },
+      { src: "/projects/emotion-cnn-e2e-happy.png", alt: "End-to-end pipeline: face detected in a photo and classified as happy (confidence 1.00). Photo: Unsplash", width: 640, height: 844 },
+      { src: "/projects/emotion-cnn-e2e-neutral.png", alt: "End-to-end pipeline on a photo with coloured lighting: neutral (confidence 0.83). Photo: Unsplash", width: 640, height: 794 },
       { src: "/projects/emotion-cnn-training.png", alt: "Validation accuracy and loss for two CNN architectures", width: 1180, height: 470 },
       { src: "/projects/emotion-cnn-confusion.png", alt: "Normalised confusion matrix of the best model", width: 555, height: 490 },
     ],

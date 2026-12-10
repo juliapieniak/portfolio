@@ -48,7 +48,7 @@ export default function Home() {
               ["3.5+", "years in international IT"],
               [String(projects.length), "portfolio projects"],
               ["R² 0.914", "best ML regression score"],
-              ["59", "automated tests in NutriTrack"],
+              ["130", "automated tests in NutriTrack"],
             ].map(([value, label]) => (
               <div key={label}>
                 <dt className="sr-only">{label}</dt>

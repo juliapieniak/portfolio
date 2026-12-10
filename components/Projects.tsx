@@ -32,7 +32,7 @@ function ProjectVisual({ project }: { project: Project }) {
     );
   }
 
-  const [main, second] = project.images;
+  const [main, ...rest] = project.images;
   return (
     <div className="flex flex-col gap-3">
       <div className="overflow-hidden rounded-2xl border border-sand-deep bg-white shadow-sm">
@@ -45,20 +45,25 @@ function ProjectVisual({ project }: { project: Project }) {
           sizes="(min-width: 1024px) 480px, 100vw"
         />
       </div>
-      {second && (
+      {rest.length > 0 && (
         <details className="group text-sm text-muted">
           <summary className="cursor-pointer select-none font-medium hover:text-accent">
-            More: {second.alt.toLowerCase()}
+            {rest.length === 1 ? `More: ${rest[0].alt.toLowerCase()}` : `More screenshots (${rest.length})`}
           </summary>
-          <div className="mt-3 overflow-hidden rounded-2xl border border-sand-deep bg-white">
-            <Image
-              src={second.src}
-              alt={second.alt}
-              width={second.width}
-              height={second.height}
-              className="h-auto w-full"
-              sizes="(min-width: 1024px) 480px, 100vw"
-            />
+          <div className="mt-3 flex flex-col gap-3">
+            {rest.map((img) => (
+              <figure key={img.src} className="overflow-hidden rounded-2xl border border-sand-deep bg-white">
+                <Image
+                  src={img.src}
+                  alt={img.alt}
+                  width={img.width}
+                  height={img.height}
+                  className="h-auto w-full"
+                  sizes="(min-width: 1024px) 480px, 100vw"
+                />
+                {rest.length > 1 && <figcaption className="px-3 py-2 text-xs">{img.alt}</figcaption>}
+              </figure>
+            ))}
           </div>
         </details>
       )}
