@@ -1,6 +1,6 @@
 import Projects from "@/components/Projects";
 import { ButtonLink, Section, Tag } from "@/components/ui";
-import { education, experience, profile, projects, skills } from "@/lib/data";
+import { education, experience, profile, skills } from "@/lib/data";
 
 const nav = [
   { href: "#about", label: "About" },
@@ -42,21 +42,6 @@ export default function Home() {
             <ButtonLink href={profile.linkedin} variant="secondary">LinkedIn</ButtonLink>
             {profile.cv && <ButtonLink href={profile.cv} variant="secondary">Download CV</ButtonLink>}
           </div>
-
-          <dl className="mt-16 grid grid-cols-2 gap-6 border-t border-sand-deep pt-8 sm:grid-cols-4">
-            {[
-              ["3.5+", "years in international IT"],
-              [String(projects.length), "portfolio projects"],
-              ["R² 0.914", "best ML regression score"],
-              ["130", "automated tests in NutriTrack"],
-            ].map(([value, label]) => (
-              <div key={label}>
-                <dt className="sr-only">{label}</dt>
-                <dd className="font-serif text-3xl">{value}</dd>
-                <dd className="mt-1 text-sm text-muted">{label}</dd>
-              </div>
-            ))}
-          </dl>
         </section>
 
         <div className="bg-sand/50">

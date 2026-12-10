@@ -1,4 +1,4 @@
-// All site content lives here — edit this file to update the portfolio.
+// All site content lives here - edit this file to update the portfolio.
 
 export const profile = {
   name: "Julia Pieniak",
@@ -12,10 +12,10 @@ export const profile = {
   headline:
     "Computer Science graduate specialising in AI & Machine Learning, with 3.5+ years in international tech environments.",
   intro:
-    "I build web applications, machine learning models and data dashboards — and I know how technology teams and business stakeholders work together, because for the last few years I have been working right between them.",
+    "I build web applications, machine learning models and data dashboards - and I know how technology teams and business stakeholders work together, because for the last few years I have been working right between them.",
   about: [
     "I graduated in Computer Science (B.Eng., 2026) with a specialisation in AI & Data Science. My projects range from a full-stack Next.js app with LLM-powered features to CNN-based emotion recognition, ML price prediction and cloud database performance testing.",
-    "Professionally, I have spent 3.5+ years in IT sourcing at Heineken and RITS — working with engineering leaders, analysing hiring data, presenting insights to stakeholders and helping build teams of architects, engineers and data specialists across Europe and the US.",
+    "Professionally, I have spent 3.5+ years in IT sourcing at Heineken and RITS - working with engineering leaders, analysing hiring data, presenting insights to stakeholders and helping build teams of architects, engineers and data specialists across Europe and the US.",
     "I am now moving fully into a technical role, where I can combine hands-on technical skills with the communication and stakeholder experience I already have.",
   ],
 };
@@ -44,11 +44,11 @@ export const projects: Project[] = [
     category: "Web",
     featured: true,
     description:
-      "A web app to plan meals, track calories and macros, manage recipes and monitor progress — now with two LLM features. Each user's data is isolated with Supabase auth and PostgreSQL Row Level Security.",
+      "A web app to plan meals, track calories and macros, manage recipes and monitor progress - now with two LLM features. Each user's data is isolated with Supabase auth and PostgreSQL Row Level Security.",
     highlights: [
       "AI estimate: describe a meal in plain text and get editable calories, macros and steps to review before saving",
       "AI assistant: answers questions about your own meals and goals via read-only tool calling",
-      "130 automated tests — unit, integration and Playwright E2E",
+      "130 automated tests - unit, integration and Playwright E2E",
       "Dashboard, meal planner, recipes and goals; architecture documented in UML",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Vercel AI SDK", "Gemini", "Zod", "Tailwind CSS", "Vitest", "Playwright"],
@@ -70,7 +70,7 @@ export const projects: Project[] = [
       "A convolutional neural network built from scratch in PyTorch to recognise 7 emotions on the FER2013 dataset (35.9k face images), extended into an end-to-end pipeline: photo → face detection (MTCNN) → emotion prediction.",
     highlights: [
       "Systematic experiments: optimizers, learning rates, dropout, depth, BatchNorm",
-      "62.4% accuracy on the unseen test set — close to the ~65% human benchmark on FER2013",
+      "62.4% accuracy on the unseen test set - close to the ~65% human benchmark on FER2013",
       "Best on 'happy' (87%) and 'surprise' (76%)",
     ],
     stack: ["Python", "PyTorch", "CNN", "Computer Vision", "MTCNN"],
@@ -147,7 +147,7 @@ export const experience = [
   {
     company: "Heineken",
     role: "IT Sourcing Specialist",
-    period: "04.2025 — present",
+    period: "04.2025 - present",
     location: "Warsaw",
     points: [
       "Closed 31 hires, including hard-to-fill senior roles: Software Development Lead, Senior Architect, Architecture Manager, Data Engineering Manager.",
@@ -158,7 +158,7 @@ export const experience = [
   {
     company: "RITS",
     role: "IT Sourcing Specialist → Mid",
-    period: "06.2023 — 04.2025",
+    period: "06.2023 - 04.2025",
     location: "Warsaw",
     points: [
       "Delivered candidates to public and private sector clients in Poland, Brussels and the US, keeping KPIs and SLAs at 90–100%.",
@@ -169,7 +169,7 @@ export const experience = [
   {
     company: "Solvd, Inc.",
     role: "Java Test Automation Trainee",
-    period: "04.2023 — 07.2023",
+    period: "04.2023 - 07.2023",
     location: "Warsaw",
     points: [
       "University internship: Java development, testing, SQL databases, Docker and Agile delivery.",
@@ -178,7 +178,7 @@ export const experience = [
   {
     company: "Miinto",
     role: "Research / Product Flow Specialist",
-    period: "11.2021 — 06.2023",
+    period: "11.2021 - 06.2023",
     location: "Warsaw",
     points: [
       "Analysed business data in Excel, Google Sheets and Power BI to support operations and decisions.",
@@ -198,9 +198,9 @@ export const education = {
   detail: "Specialisation: AI & Data Science · Graduated 07.2026",
   schools: "Polish-Japanese Academy of Information Technology → University of Economics and Human Sciences (Vizja), Warsaw",
   courses: [
-    "AI in Business Development — Google (2025)",
-    "IT Systems Security — CyberSkiller (2024)",
-    "Python Project Lab — PJATK (2023)",
+    "AI in Business Development - Google (2025)",
+    "IT Systems Security - CyberSkiller (2024)",
+    "Python Project Lab - PJATK (2023)",
   ],
   languages: "Polish (native), English (C1)",
 };

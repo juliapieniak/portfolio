@@ -1,4 +1,4 @@
-# Julia Pieniak — Portfolio
+# Julia Pieniak - Portfolio
 
 Personal portfolio built with **Next.js 15**, **TypeScript** and **Tailwind CSS v4**, deployed on **Vercel**.
 
@@ -21,4 +21,4 @@ Project images are in `public/projects/`.
 
 ## Deploy
 
-Push to GitHub and import the repository in Vercel — every push to `main` redeploys the site.
+Push to GitHub and import the repository in Vercel - every push to `main` redeploys the site.
